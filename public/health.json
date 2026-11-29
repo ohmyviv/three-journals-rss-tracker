@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T01:07:40+08:00",
+  "generated_at": "2026-11-30T04:52:44+08:00",
   "status": "success_zero_new",
-  "latest_run_id": "discover-2026-11-30T010740p0800",
+  "latest_run_id": "discover-2026-11-30T045243p0800",
   "source_status": {
     "nature": "not_modified",
     "science": "success",
     "cell": "success"
   },
   "scheduler_delayed": true,
-  "scheduler_delay_minutes": 510.7,
+  "scheduler_delay_minutes": 489.7,
   "late_discovery_recovery": false,
   "doi_index_count": 3103,
   "pending_doi_count": 6,
