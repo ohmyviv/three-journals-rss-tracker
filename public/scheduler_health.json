@@ -1,25 +1,20 @@
 {
-  "generated_at": "2026-12-01T18:58:49+08:00",
+  "generated_at": "2026-12-01T20:11:41+08:00",
   "status": "scheduler_delayed",
-  "total_events": 1665,
+  "total_events": 1666,
   "latest_event": {
-    "workflow": "freeze_daily_batch",
-    "trigger_type": "workflow_run",
-    "schedule_expression_utc": null,
-    "scheduled_for": null,
-    "triggered_at": "2026-12-01T18:58:48+08:00",
-    "delay_minutes": null,
+    "workflow": "europe_pmc_audit",
+    "trigger_type": "schedule",
+    "schedule_expression_utc": "41 23 * * *",
+    "scheduled_for": "2026-12-01T07:41:00+08:00",
+    "triggered_at": "2026-12-01T20:11:05+08:00",
+    "delay_minutes": 750.1,
     "delay_threshold_minutes": 15,
-    "scheduler_delayed": false,
-    "status": "non_scheduled",
-    "batch_id": "daily-2026-12-01",
-    "target_date": "2026-12-01",
-    "outcome": "success_new_items",
-    "late_recovery_dois": 0,
-    "cross_day_carryover_dois": 0,
-    "cross_day_carryover_missing_doi": 0,
-    "recovery_updated_batch": false,
-    "completed_at": "2026-12-01T18:58:49+08:00"
+    "scheduler_delayed": true,
+    "status": "scheduler_delayed",
+    "run_id": "europe-pmc-2026-12-01T201105p0800",
+    "outcome": "success",
+    "completed_at": "2026-12-01T20:11:41+08:00"
   },
   "workflows": {
     "rss_discovery": {
@@ -70,23 +65,23 @@
       }
     },
     "europe_pmc_audit": {
-      "runs": 112,
-      "scheduled_runs": 111,
-      "delayed_runs": 107,
-      "max_delay_minutes": 444.6,
+      "runs": 113,
+      "scheduled_runs": 112,
+      "delayed_runs": 108,
+      "max_delay_minutes": 750.1,
       "latest_event": {
         "workflow": "europe_pmc_audit",
         "trigger_type": "schedule",
         "schedule_expression_utc": "41 23 * * *",
-        "scheduled_for": "2026-11-30T07:41:00+08:00",
-        "triggered_at": "2026-11-30T12:29:52+08:00",
-        "delay_minutes": 288.9,
+        "scheduled_for": "2026-12-01T07:41:00+08:00",
+        "triggered_at": "2026-12-01T20:11:05+08:00",
+        "delay_minutes": 750.1,
         "delay_threshold_minutes": 15,
         "scheduler_delayed": true,
         "status": "scheduler_delayed",
-        "run_id": "europe-pmc-2026-11-30T122952p0800",
+        "run_id": "europe-pmc-2026-12-01T201105p0800",
         "outcome": "success",
-        "completed_at": "2026-11-30T12:30:18+08:00"
+        "completed_at": "2026-12-01T20:11:41+08:00"
       }
     }
   }
