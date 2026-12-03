@@ -1,24 +1,25 @@
 {
-  "generated_at": "2026-12-03T12:08:26+08:00",
+  "generated_at": "2026-12-03T12:51:12+08:00",
   "status": "scheduler_delayed",
-  "total_events": 1687,
+  "total_events": 1688,
   "latest_event": {
     "workflow": "freeze_daily_batch",
     "trigger_type": "schedule",
-    "schedule_expression_utc": "31 4 * * *",
-    "scheduled_for": "2026-12-02T12:31:00+08:00",
-    "triggered_at": "2026-12-03T12:08:26+08:00",
-    "delay_minutes": 1417.4,
+    "schedule_expression_utc": "11 5 * * *",
+    "scheduled_for": "2026-12-02T13:11:00+08:00",
+    "triggered_at": "2026-12-03T12:51:12+08:00",
+    "delay_minutes": 1420.2,
     "delay_threshold_minutes": 15,
     "scheduler_delayed": true,
     "status": "scheduler_delayed",
     "batch_id": "daily-2026-12-03",
     "target_date": "2026-12-03",
-    "outcome": "too_early",
-    "completed_at": "2026-12-03T12:08:26+08:00",
-    "now_at": "2026-12-03T12:08:26+08:00",
-    "cutoff_at": "2026-12-03T12:17:00+08:00",
-    "existing_premature_batch": false
+    "outcome": "success_new_items",
+    "late_recovery_dois": 0,
+    "cross_day_carryover_dois": 2,
+    "cross_day_carryover_missing_doi": 0,
+    "recovery_updated_batch": false,
+    "completed_at": "2026-12-03T12:51:12+08:00"
   },
   "workflows": {
     "rss_discovery": {
@@ -44,27 +45,28 @@
       }
     },
     "freeze_daily_batch": {
-      "runs": 898,
-      "scheduled_runs": 225,
-      "delayed_runs": 225,
-      "max_delay_minutes": 1417.4,
+      "runs": 899,
+      "scheduled_runs": 226,
+      "delayed_runs": 226,
+      "max_delay_minutes": 1420.2,
       "latest_event": {
         "workflow": "freeze_daily_batch",
         "trigger_type": "schedule",
-        "schedule_expression_utc": "31 4 * * *",
-        "scheduled_for": "2026-12-02T12:31:00+08:00",
-        "triggered_at": "2026-12-03T12:08:26+08:00",
-        "delay_minutes": 1417.4,
+        "schedule_expression_utc": "11 5 * * *",
+        "scheduled_for": "2026-12-02T13:11:00+08:00",
+        "triggered_at": "2026-12-03T12:51:12+08:00",
+        "delay_minutes": 1420.2,
         "delay_threshold_minutes": 15,
         "scheduler_delayed": true,
         "status": "scheduler_delayed",
         "batch_id": "daily-2026-12-03",
         "target_date": "2026-12-03",
-        "outcome": "too_early",
-        "completed_at": "2026-12-03T12:08:26+08:00",
-        "now_at": "2026-12-03T12:08:26+08:00",
-        "cutoff_at": "2026-12-03T12:17:00+08:00",
-        "existing_premature_batch": false
+        "outcome": "success_new_items",
+        "late_recovery_dois": 0,
+        "cross_day_carryover_dois": 2,
+        "cross_day_carryover_missing_doi": 0,
+        "recovery_updated_batch": false,
+        "completed_at": "2026-12-03T12:51:12+08:00"
       }
     },
     "europe_pmc_audit": {
