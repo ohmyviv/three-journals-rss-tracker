@@ -1,22 +1,24 @@
 {
-  "generated_at": "2026-12-04T05:36:21+08:00",
+  "generated_at": "2026-12-04T05:37:08+08:00",
   "status": "scheduler_delayed",
-  "total_events": 1693,
+  "total_events": 1694,
   "latest_event": {
-    "workflow": "rss_discovery",
-    "trigger_type": "schedule",
-    "schedule_expression_utc": "23 22 * * *",
-    "scheduled_for": "2026-12-03T06:23:00+08:00",
-    "triggered_at": "2026-12-04T05:36:17+08:00",
-    "delay_minutes": 1393.3,
+    "workflow": "freeze_daily_batch",
+    "trigger_type": "workflow_run",
+    "schedule_expression_utc": null,
+    "scheduled_for": null,
+    "triggered_at": "2026-12-04T05:37:08+08:00",
+    "delay_minutes": null,
     "delay_threshold_minutes": 15,
-    "scheduler_delayed": true,
-    "status": "scheduler_delayed",
-    "late_discovery_recovery": true,
-    "intended_batch_date": "2026-12-03",
-    "run_id": "discover-2026-12-04T053617p0800",
-    "outcome": "success_new_items",
-    "completed_at": "2026-12-04T05:36:21+08:00"
+    "scheduler_delayed": false,
+    "status": "non_scheduled",
+    "batch_id": "daily-2026-12-04",
+    "target_date": "2026-12-04",
+    "outcome": "too_early",
+    "completed_at": "2026-12-04T05:37:08+08:00",
+    "now_at": "2026-12-04T05:37:08+08:00",
+    "cutoff_at": "2026-12-04T12:17:00+08:00",
+    "existing_premature_batch": false
   },
   "workflows": {
     "rss_discovery": {
@@ -42,7 +44,7 @@
       }
     },
     "freeze_daily_batch": {
-      "runs": 901,
+      "runs": 902,
       "scheduled_runs": 226,
       "delayed_runs": 226,
       "max_delay_minutes": 1420.2,
@@ -51,15 +53,18 @@
         "trigger_type": "workflow_run",
         "schedule_expression_utc": null,
         "scheduled_for": null,
-        "triggered_at": "2026-12-03T23:18:40+08:00",
+        "triggered_at": "2026-12-04T05:37:08+08:00",
         "delay_minutes": null,
         "delay_threshold_minutes": 15,
         "scheduler_delayed": false,
         "status": "non_scheduled",
-        "batch_id": "daily-2026-12-03",
-        "target_date": "2026-12-03",
-        "outcome": "no_late_recovery_needed",
-        "completed_at": "2026-12-03T23:18:40+08:00"
+        "batch_id": "daily-2026-12-04",
+        "target_date": "2026-12-04",
+        "outcome": "too_early",
+        "completed_at": "2026-12-04T05:37:08+08:00",
+        "now_at": "2026-12-04T05:37:08+08:00",
+        "cutoff_at": "2026-12-04T12:17:00+08:00",
+        "existing_premature_batch": false
       }
     },
     "europe_pmc_audit": {
