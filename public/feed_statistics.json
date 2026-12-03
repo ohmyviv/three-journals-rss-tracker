@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T18:35:53+08:00",
+  "generated_at": "2026-12-03T23:17:51+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 676,
-      "successful_checks": 675,
+      "checks": 677,
+      "successful_checks": 676,
       "failed_checks": 1,
       "checks_with_new_items": 44,
       "total_new_items_observed": 140,
@@ -30,12 +30,12 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-03T18:35:37+08:00",
-      "last_success_at": "2026-12-03T18:35:37+08:00"
+      "last_checked_at": "2026-12-03T23:17:49+08:00",
+      "last_success_at": "2026-12-03T23:17:49+08:00"
     },
     "nature": {
-      "checks": 676,
-      "successful_checks": 676,
+      "checks": 677,
+      "successful_checks": 677,
       "failed_checks": 0,
       "checks_with_new_items": 264,
       "total_new_items_observed": 1516,
@@ -74,12 +74,12 @@
         "Monday": 24,
         "Sunday": 3
       },
-      "last_checked_at": "2026-12-03T18:35:37+08:00",
-      "last_success_at": "2026-12-03T18:35:37+08:00"
+      "last_checked_at": "2026-12-03T23:17:49+08:00",
+      "last_success_at": "2026-12-03T23:17:49+08:00"
     },
     "science": {
-      "checks": 676,
-      "successful_checks": 676,
+      "checks": 677,
+      "successful_checks": 677,
       "failed_checks": 0,
       "checks_with_new_items": 19,
       "total_new_items_observed": 614,
@@ -100,8 +100,8 @@
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-03T18:35:37+08:00",
-      "last_success_at": "2026-12-03T18:35:37+08:00"
+      "last_checked_at": "2026-12-03T23:17:49+08:00",
+      "last_success_at": "2026-12-03T23:17:49+08:00"
     }
   }
 }
