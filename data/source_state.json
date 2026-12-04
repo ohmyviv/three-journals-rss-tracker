@@ -1,18 +1,18 @@
 {
   "nature": {
-    "etag": "\"f81567be769f31bb39e3460bfdb75363\"",
+    "etag": "\"fd7f4b0c7aafce3ec4727a87089b613a\"",
     "last_modified": null,
-    "feed_hash": "8325355c3023500dccdb377d1d6d83bc4e339d348e9e943f4433160ee88f185e",
-    "last_success_at": "2026-12-05T01:20:26+08:00",
-    "last_checked_at": "2026-12-05T01:20:26+08:00",
+    "feed_hash": "c8ac036eeb8a2cfccacf926beee2f097beb3b6f523cfc42b5713d8ad75d2db23",
+    "last_success_at": "2026-12-05T05:10:50+08:00",
+    "last_checked_at": "2026-12-05T05:10:50+08:00",
     "last_status": "success",
     "last_error": null
   },
   "science": {
-    "last_checked_at": "2026-12-05T01:20:26+08:00",
+    "last_checked_at": "2026-12-05T05:10:50+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_success_at": "2026-12-05T01:20:26+08:00",
+    "last_success_at": "2026-12-05T05:10:50+08:00",
     "primary_last_status": "failed",
     "primary_last_http_status": 403,
     "fallback_last_success_at": "2026-10-02T22:56:16+08:00",
@@ -20,14 +20,14 @@
     "fallback_query_mode": "created",
     "fallback_query_start": "2026-09-30",
     "etag": null,
-    "last_modified": "Thu, 03 Dec 2026 20:00:53 GMT",
-    "feed_hash": "7a2f584ac39ba27a2cf272a716cd1a57ea92bed6c4c28c3368c63434e68defc9"
+    "last_modified": "Fri, 04 Dec 2026 20:00:53 GMT",
+    "feed_hash": "57f66311314f3e9fe4880108b6a1188e7df149c8eae23158626ce59088fd27fc"
   },
   "cell": {
-    "last_checked_at": "2026-12-05T01:20:26+08:00",
+    "last_checked_at": "2026-12-05T05:10:50+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_success_at": "2026-12-05T01:20:26+08:00",
+    "last_success_at": "2026-12-05T05:10:50+08:00",
     "primary_last_status": "failed",
     "primary_last_http_status": 403,
     "fallback_last_success_at": "2026-10-02T22:56:16+08:00",
