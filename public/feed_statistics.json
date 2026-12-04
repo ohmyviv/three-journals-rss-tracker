@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T12:07:54+08:00",
+  "generated_at": "2026-12-04T19:05:59+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 681,
-      "successful_checks": 680,
+      "checks": 682,
+      "successful_checks": 681,
       "failed_checks": 1,
       "checks_with_new_items": 44,
       "total_new_items_observed": 140,
@@ -30,15 +30,15 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-04T12:07:51+08:00",
-      "last_success_at": "2026-12-04T12:07:51+08:00"
+      "last_checked_at": "2026-12-04T19:05:58+08:00",
+      "last_success_at": "2026-12-04T19:05:58+08:00"
     },
     "nature": {
-      "checks": 681,
-      "successful_checks": 681,
+      "checks": 682,
+      "successful_checks": 682,
       "failed_checks": 0,
-      "checks_with_new_items": 265,
-      "total_new_items_observed": 1524,
+      "checks_with_new_items": 266,
+      "total_new_items_observed": 1526,
       "new_item_checks_by_hour": {
         "21:00-21:59": 29,
         "08:00-08:59": 27,
@@ -46,9 +46,9 @@
         "02:00-02:59": 19,
         "00:00-00:59": 18,
         "23:00-23:59": 14,
+        "19:00-19:59": 12,
         "03:00-03:59": 12,
         "17:00-17:59": 11,
-        "19:00-19:59": 11,
         "09:00-09:59": 11,
         "18:00-18:59": 11,
         "06:00-06:59": 10,
@@ -69,17 +69,17 @@
         "Wednesday": 56,
         "Tuesday": 52,
         "Thursday": 52,
-        "Friday": 49,
+        "Friday": 50,
         "Saturday": 29,
         "Monday": 24,
         "Sunday": 3
       },
-      "last_checked_at": "2026-12-04T12:07:51+08:00",
-      "last_success_at": "2026-12-04T12:07:51+08:00"
+      "last_checked_at": "2026-12-04T19:05:58+08:00",
+      "last_success_at": "2026-12-04T19:05:58+08:00"
     },
     "science": {
-      "checks": 681,
-      "successful_checks": 681,
+      "checks": 682,
+      "successful_checks": 682,
       "failed_checks": 0,
       "checks_with_new_items": 20,
       "total_new_items_observed": 652,
@@ -100,8 +100,8 @@
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-04T12:07:51+08:00",
-      "last_success_at": "2026-12-04T12:07:51+08:00"
+      "last_checked_at": "2026-12-04T19:05:58+08:00",
+      "last_success_at": "2026-12-04T19:05:58+08:00"
     }
   }
 }
