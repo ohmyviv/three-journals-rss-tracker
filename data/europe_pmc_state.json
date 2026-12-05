@@ -1,18 +1,18 @@
 {
   "science": {
-    "last_checked_at": "2026-12-04T19:40:25+08:00",
-    "last_success_at": "2026-12-04T06:17:56+08:00",
-    "last_status": "failed",
-    "last_error": "HTTP 503: <html>\r\n<head><title>503 Service Temporarily Unavailable</title></head>\r\n<body>\r\n<center><h1>503 Service Temporarily Unavailable</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
-    "last_query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-04 TO 2026-12-04]",
+    "last_checked_at": "2026-12-05T12:43:35+08:00",
+    "last_success_at": "2026-12-05T12:43:35+08:00",
+    "last_status": "success",
+    "last_error": null,
+    "last_query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-05 TO 2026-12-05]",
     "last_mode": "live"
   },
   "cell": {
-    "last_checked_at": "2026-12-04T19:40:25+08:00",
-    "last_success_at": "2026-12-04T19:40:25+08:00",
+    "last_checked_at": "2026-12-05T12:43:35+08:00",
+    "last_success_at": "2026-12-05T12:43:35+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-04 TO 2026-12-04]",
+    "last_query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-05 TO 2026-12-05]",
     "last_mode": "live"
   }
 }
