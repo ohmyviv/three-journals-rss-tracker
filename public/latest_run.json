@@ -1,41 +1,46 @@
 {
   "schema_version": "1.0",
-  "run_id": "discover-2026-12-07T174401p0800",
+  "run_id": "discover-2026-12-07T194814p0800",
   "mode": "live",
-  "checked_at": "2026-12-07T17:44:01+08:00",
+  "checked_at": "2026-12-07T19:48:14+08:00",
   "timezone": "Asia/Shanghai",
-  "status": "success_zero_new",
+  "status": "success_new_items",
   "trigger_type": "schedule",
-  "schedule_expression_utc": "7 1 * * *",
-  "scheduled_for": "2026-12-07T09:07:00+08:00",
-  "triggered_at": "2026-12-07T17:44:01+08:00",
-  "scheduler_delay_minutes": 517.0,
+  "schedule_expression_utc": "23 2 * * *",
+  "scheduled_for": "2026-12-07T10:23:00+08:00",
+  "triggered_at": "2026-12-07T19:48:14+08:00",
+  "scheduler_delay_minutes": 565.2,
   "scheduler_delayed": true,
   "late_discovery_recovery": true,
   "intended_batch_date": "2026-12-07",
   "source_status": {
-    "nature": "not_modified",
+    "nature": "success",
     "science": "success",
     "cell": "success"
   },
   "counts": {
-    "new_dois": 0,
+    "new_dois": 4,
     "new_pending_doi": 0,
     "seed_dois": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 61,
-    "items_seen": 61,
-    "late_recovery_dois": 0,
+    "duplicates": 132,
+    "items_seen": 136,
+    "late_recovery_dois": 4,
     "late_recovery_pending_doi": 0,
-    "china_team_lookup_attempted": 0,
+    "china_team_lookup_attempted": 4,
     "china_team_lookup_enriched": 0,
-    "china_team_lookup_failed": 0,
-    "china_team_unknown": 0
+    "china_team_lookup_failed": 1,
+    "china_team_unknown": 4
   },
-  "new_dois": [],
+  "new_dois": [
+    "10.1038/d41586-026-03901-7",
+    "10.1038/d41586-026-03814-5",
+    "10.1038/d41586-026-03963-7",
+    "10.1038/d41586-026-03966-4"
+  ],
   "new_pending_keys": [],
   "seed_dois": [],
   "seed_pending_keys": [],
-  "completed_at": "2026-12-07T17:44:02+08:00"
+  "completed_at": "2026-12-07T19:48:15+08:00"
 }
