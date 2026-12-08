@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T19:49:02+08:00",
+  "generated_at": "2026-12-08T21:27:18+08:00",
   "status": "success_new_items",
-  "latest_run_id": "discover-2026-12-08T194901p0800",
+  "latest_run_id": "discover-2026-12-08T212716p0800",
   "source_status": {
     "nature": "success",
     "science": "success",
     "cell": "success"
   },
   "scheduler_delayed": true,
-  "scheduler_delay_minutes": 642.0,
+  "scheduler_delay_minutes": 664.3,
   "late_discovery_recovery": true,
-  "doi_index_count": 3282,
+  "doi_index_count": 3285,
   "pending_doi_count": 6,
   "deep_analysis_queue_count": 1,
   "deep_analysis_record_count": 355
