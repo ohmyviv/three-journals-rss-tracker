@@ -1,61 +1,65 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-08T163438p0800",
-  "checked_at": "2026-12-08T16:34:38+08:00",
+  "run_id": "europe-pmc-2026-12-09T155628p0800",
+  "checked_at": "2026-12-09T15:56:28+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-08T07:41:00+08:00",
-  "triggered_at": "2026-12-08T16:34:38+08:00",
-  "scheduler_delay_minutes": 533.6,
+  "scheduled_for": "2026-12-09T07:41:00+08:00",
+  "triggered_at": "2026-12-09T15:56:28+08:00",
+  "scheduler_delay_minutes": 495.5,
   "scheduler_delayed": true,
   "status": "success",
   "counts": {
-    "items_seen": 189,
-    "new_dois": 0,
+    "items_seen": 191,
+    "new_dois": 3,
     "seed_dois": 0,
     "new_pending_doi": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 189,
-    "records_enriched": 2,
+    "duplicates": 188,
+    "records_enriched": 3,
     "late_recovery_dois": 0,
     "late_recovery_pending_doi": 0
   },
-  "new_dois": [],
+  "new_dois": [
+    "10.1016/j.cell.2026.11.021",
+    "10.1016/j.cell.2026.11.019",
+    "10.1016/j.cell.2026.11.018"
+  ],
   "seed_dois": [],
   "new_pending_keys": [],
   "seed_pending_keys": [],
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-08 TO 2026-12-08]",
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-09 TO 2026-12-09]",
       "status": "success",
       "http_status": 200,
-      "attempts": 1,
-      "duration_seconds": 2.172,
+      "attempts": 2,
+      "duration_seconds": 67.187,
       "pages": 1,
-      "items_returned": 161,
+      "items_returned": 160,
       "error": null,
       "new_dois": 0,
       "seed_dois": 0,
-      "duplicates": 161,
-      "records_enriched": 2
+      "duplicates": 160,
+      "records_enriched": 0
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-08 TO 2026-12-08]",
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-09 TO 2026-12-09]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 28.574,
+      "duration_seconds": 13.633,
       "pages": 1,
-      "items_returned": 28,
+      "items_returned": 31,
       "error": null,
-      "new_dois": 0,
+      "new_dois": 3,
       "seed_dois": 0,
       "duplicates": 28,
-      "records_enriched": 0
+      "records_enriched": 3
     }
   },
-  "completed_at": "2026-12-08T16:35:09+08:00"
+  "completed_at": "2026-12-09T15:57:49+08:00"
 }
