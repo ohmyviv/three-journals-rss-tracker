@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "run_id": "discover-2026-12-09T230638p0800",
+  "run_id": "discover-2026-12-10T002652p0800",
   "mode": "live",
-  "checked_at": "2026-12-09T23:06:38+08:00",
+  "checked_at": "2026-12-10T00:26:52+08:00",
   "timezone": "Asia/Shanghai",
   "status": "success_new_items",
   "trigger_type": "schedule",
-  "schedule_expression_utc": "23 2 * * *",
-  "scheduled_for": "2026-12-09T10:23:00+08:00",
-  "triggered_at": "2026-12-09T23:06:38+08:00",
-  "scheduler_delay_minutes": 763.6,
+  "schedule_expression_utc": "7 3 * * *",
+  "scheduled_for": "2026-12-09T11:07:00+08:00",
+  "triggered_at": "2026-12-10T00:26:52+08:00",
+  "scheduler_delay_minutes": 799.9,
   "scheduler_delayed": true,
   "late_discovery_recovery": true,
   "intended_batch_date": "2026-12-09",
@@ -19,29 +19,25 @@
     "cell": "success"
   },
   "counts": {
-    "new_dois": 5,
+    "new_dois": 1,
     "new_pending_doi": 0,
     "seed_dois": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 131,
+    "duplicates": 135,
     "items_seen": 136,
-    "late_recovery_dois": 5,
+    "late_recovery_dois": 1,
     "late_recovery_pending_doi": 0,
-    "china_team_lookup_attempted": 5,
+    "china_team_lookup_attempted": 1,
     "china_team_lookup_enriched": 0,
     "china_team_lookup_failed": 0,
-    "china_team_unknown": 5
+    "china_team_unknown": 1
   },
   "new_dois": [
-    "10.1038/d41586-026-03918-y",
-    "10.1038/d41586-026-03786-6",
-    "10.1038/d41586-026-03956-6",
-    "10.1038/d41586-026-03528-8",
-    "10.1038/d41586-026-03460-x"
+    "10.1038/d41586-026-04004-z"
   ],
   "new_pending_keys": [],
   "seed_dois": [],
   "seed_pending_keys": [],
-  "completed_at": "2026-12-09T23:06:42+08:00"
+  "completed_at": "2026-12-10T00:26:53+08:00"
 }
