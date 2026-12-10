@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "run_id": "discover-2026-12-10T231830p0800",
+  "run_id": "discover-2026-12-11T005933p0800",
   "mode": "live",
-  "checked_at": "2026-12-10T23:18:30+08:00",
+  "checked_at": "2026-12-11T00:59:33+08:00",
   "timezone": "Asia/Shanghai",
   "status": "success_new_items",
   "trigger_type": "schedule",
-  "schedule_expression_utc": "7 1 * * *",
-  "scheduled_for": "2026-12-10T09:07:00+08:00",
-  "triggered_at": "2026-12-10T23:18:30+08:00",
-  "scheduler_delay_minutes": 851.5,
+  "schedule_expression_utc": "23 2 * * *",
+  "scheduled_for": "2026-12-10T10:23:00+08:00",
+  "triggered_at": "2026-12-11T00:59:33+08:00",
+  "scheduler_delay_minutes": 876.5,
   "scheduler_delayed": true,
   "late_discovery_recovery": true,
   "intended_batch_date": "2026-12-10",
@@ -19,31 +19,32 @@
     "cell": "success"
   },
   "counts": {
-    "new_dois": 7,
+    "new_dois": 8,
     "new_pending_doi": 0,
     "seed_dois": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 129,
+    "duplicates": 128,
     "items_seen": 136,
-    "late_recovery_dois": 7,
+    "late_recovery_dois": 8,
     "late_recovery_pending_doi": 0,
-    "china_team_lookup_attempted": 7,
+    "china_team_lookup_attempted": 8,
     "china_team_lookup_enriched": 0,
-    "china_team_lookup_failed": 0,
-    "china_team_unknown": 7
+    "china_team_lookup_failed": 1,
+    "china_team_unknown": 8
   },
   "new_dois": [
-    "10.1038/d41586-026-03991-3",
-    "10.1038/d41586-026-03758-w",
-    "10.1038/d41586-026-04034-7",
-    "10.1038/d41586-026-03855-w",
-    "10.1038/s41586-026-11471-x",
-    "10.1038/s41586-026-11529-w",
-    "10.1038/d41586-026-04049-0"
+    "10.1038/d41586-026-04041-8",
+    "10.1038/d41586-026-04030-x",
+    "10.1038/d41586-026-04042-7",
+    "10.1016/j.cell.2026.10.030",
+    "10.1016/j.cell.2026.10.043",
+    "10.1016/j.cell.2026.11.015",
+    "10.1016/j.cell.2026.11.006",
+    "10.1016/j.cell.2026.10.048"
   ],
   "new_pending_keys": [],
   "seed_dois": [],
   "seed_pending_keys": [],
-  "completed_at": "2026-12-10T23:18:32+08:00"
+  "completed_at": "2026-12-11T00:59:36+08:00"
 }
