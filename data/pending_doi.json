@@ -1610,5 +1610,108 @@
     "last_updated_at": "2026-11-23T11:59:46+08:00",
     "batch_id": "daily-2026-11-22",
     "batched_at": "2026-11-22T15:57:50+08:00"
+  },
+  "tmp:c50ee02f56e63758783be8ee": {
+    "item_key": "tmp:c50ee02f56e63758783be8ee",
+    "doi": null,
+    "journal": "Science",
+    "feed_id": "science",
+    "title": "A neural code for generative speech production in human Wernicke’s area",
+    "source_url": "https://europepmc.org/article/PMC/PMC13862206",
+    "rss_reported_time": "2026-11-19T08:00:00+08:00",
+    "authors_rss": [
+      "Silva A",
+      "Leonard M",
+      "Hullett P",
+      "Levy D",
+      "Wang C",
+      "Xu D",
+      "Bhaya-Grossman I",
+      "Chang E"
+    ],
+    "author_affiliations": [
+      {
+        "author": "Silva A",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Leonard M",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Hullett P",
+        "affiliations": [
+          "Weill Institute for Neuroscience, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Levy D",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Wang C",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Xu D",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Bhaya-Grossman I",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      },
+      {
+        "author": "Chang E",
+        "affiliations": [
+          "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA."
+        ],
+        "corresponding": false
+      }
+    ],
+    "affiliations": [
+      "Department of Neurological Surgery, University of California, San Francisco, San Francisco, CA, USA.",
+      "Weill Institute for Neuroscience, University of California, San Francisco, San Francisco, CA, USA."
+    ],
+    "tags_rss": [
+      "research-article",
+      "Journal Article"
+    ],
+    "summary_rss": "",
+    "first_seen_at": "2026-12-13T18:16:41+08:00",
+    "china_team_status": "no_china_signal",
+    "china_institutions": [],
+    "china_key_authors": [],
+    "china_team_evidence": [
+      "europe_pmc:affiliation_checked"
+    ],
+    "metadata_source": "europe_pmc",
+    "temporary_key": "tmp:c50ee02f56e63758783be8ee",
+    "discovery_status": "live_discovery",
+    "doi_status": "pending",
+    "first_seen_run_id": "europe-pmc-2026-12-13T181641p0800",
+    "last_absent_at": "2026-12-12T20:28:23+08:00",
+    "appearance_window_start": "2026-12-12T20:28:23+08:00",
+    "appearance_window_end": "2026-12-13T18:16:41+08:00",
+    "last_seen_at": "2026-12-13T18:16:41+08:00",
+    "last_updated_at": "2026-12-13T18:16:41+08:00"
   }
 }
