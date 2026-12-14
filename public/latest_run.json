@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "run_id": "discover-2026-12-15T014333p0800",
+  "run_id": "discover-2026-12-15T025914p0800",
   "mode": "live",
-  "checked_at": "2026-12-15T01:43:33+08:00",
+  "checked_at": "2026-12-15T02:59:14+08:00",
   "timezone": "Asia/Shanghai",
   "status": "success_new_items",
   "trigger_type": "schedule",
-  "schedule_expression_utc": "23 2 * * *",
-  "scheduled_for": "2026-12-14T10:23:00+08:00",
-  "triggered_at": "2026-12-15T01:43:33+08:00",
-  "scheduler_delay_minutes": 920.5,
+  "schedule_expression_utc": "7 3 * * *",
+  "scheduled_for": "2026-12-14T11:07:00+08:00",
+  "triggered_at": "2026-12-15T02:59:14+08:00",
+  "scheduler_delay_minutes": 952.2,
   "scheduler_delayed": true,
   "late_discovery_recovery": true,
   "intended_batch_date": "2026-12-14",
@@ -34,11 +34,11 @@
     "china_team_unknown": 2
   },
   "new_dois": [
-    "10.1038/s41586-026-11517-0",
-    "10.1038/d41586-026-04033-8"
+    "10.1038/d41586-026-04090-z",
+    "10.1038/d41586-026-04079-8"
   ],
   "new_pending_keys": [],
   "seed_dois": [],
   "seed_pending_keys": [],
-  "completed_at": "2026-12-15T01:43:34+08:00"
+  "completed_at": "2026-12-15T02:59:15+08:00"
 }
