@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T03:06:15+08:00",
+  "generated_at": "2026-12-17T05:23:09+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 755,
-      "successful_checks": 754,
+      "checks": 756,
+      "successful_checks": 755,
       "failed_checks": 1,
       "checks_with_new_items": 45,
       "total_new_items_observed": 145,
@@ -30,15 +30,15 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-17T03:06:04+08:00",
-      "last_success_at": "2026-12-17T03:06:04+08:00"
+      "last_checked_at": "2026-12-17T05:23:07+08:00",
+      "last_success_at": "2026-12-17T05:23:07+08:00"
     },
     "nature": {
-      "checks": 755,
-      "successful_checks": 755,
+      "checks": 756,
+      "successful_checks": 756,
       "failed_checks": 0,
-      "checks_with_new_items": 300,
-      "total_new_items_observed": 1728,
+      "checks_with_new_items": 301,
+      "total_new_items_observed": 1731,
       "new_item_checks_by_hour": {
         "21:00-21:59": 32,
         "08:00-08:59": 27,
@@ -56,8 +56,8 @@
         "20:00-20:59": 10,
         "10:00-10:59": 9,
         "22:00-22:59": 9,
+        "05:00-05:59": 9,
         "15:00-15:59": 8,
-        "05:00-05:59": 8,
         "13:00-13:59": 6,
         "07:00-07:59": 5,
         "16:00-16:59": 5,
@@ -68,18 +68,18 @@
       "new_item_checks_by_weekday": {
         "Wednesday": 65,
         "Tuesday": 59,
-        "Thursday": 56,
+        "Thursday": 57,
         "Friday": 53,
         "Saturday": 36,
         "Monday": 27,
         "Sunday": 4
       },
-      "last_checked_at": "2026-12-17T03:06:04+08:00",
-      "last_success_at": "2026-12-17T03:06:04+08:00"
+      "last_checked_at": "2026-12-17T05:23:07+08:00",
+      "last_success_at": "2026-12-17T05:23:07+08:00"
     },
     "science": {
-      "checks": 755,
-      "successful_checks": 755,
+      "checks": 756,
+      "successful_checks": 756,
       "failed_checks": 0,
       "checks_with_new_items": 21,
       "total_new_items_observed": 692,
@@ -100,8 +100,8 @@
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-17T03:06:04+08:00",
-      "last_success_at": "2026-12-17T03:06:04+08:00"
+      "last_checked_at": "2026-12-17T05:23:07+08:00",
+      "last_success_at": "2026-12-17T05:23:07+08:00"
     }
   }
 }
