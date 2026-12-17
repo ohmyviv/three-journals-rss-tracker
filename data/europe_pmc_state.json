@@ -1,17 +1,17 @@
 {
   "science": {
-    "last_checked_at": "2026-12-16T18:17:55+08:00",
+    "last_checked_at": "2026-12-17T11:32:08+08:00",
     "last_success_at": "2026-12-16T18:17:55+08:00",
-    "last_status": "success",
-    "last_error": null,
+    "last_status": "failed",
+    "last_error": "HTTP 500: <!doctype html>\n<html lang=\"en\" class=\"vf-no-js\">\n  <head>\n    <script>\n// Detect if JS is on and swap vf-no-js for vf-js on the html element\n(function(H){H.className=H.className.replace(/\\bvf-no-js\\b",
     "last_query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-16 TO 2026-12-16]",
     "last_mode": "live"
   },
   "cell": {
-    "last_checked_at": "2026-12-16T18:17:55+08:00",
+    "last_checked_at": "2026-12-17T11:32:08+08:00",
     "last_success_at": "2026-12-16T18:17:55+08:00",
-    "last_status": "success",
-    "last_error": null,
+    "last_status": "failed",
+    "last_error": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}",
     "last_query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-16 TO 2026-12-16]",
     "last_mode": "live"
   }

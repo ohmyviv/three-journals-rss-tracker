@@ -1,25 +1,23 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-16T181755p0800",
-  "checked_at": "2026-12-16T18:17:55+08:00",
+  "run_id": "europe-pmc-2026-12-17T113208p0800",
+  "checked_at": "2026-12-17T11:32:08+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-16T07:41:00+08:00",
-  "triggered_at": "2026-12-16T18:17:55+08:00",
-  "scheduler_delay_minutes": 636.9,
+  "scheduled_for": "2026-12-17T07:41:00+08:00",
+  "triggered_at": "2026-12-17T11:32:08+08:00",
+  "scheduler_delay_minutes": 231.1,
   "scheduler_delayed": true,
-  "status": "success",
+  "status": "failed",
   "counts": {
-    "items_seen": 192,
+    "items_seen": 0,
     "new_dois": 0,
     "seed_dois": 0,
     "new_pending_doi": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 192,
-    "records_enriched": 3,
-    "late_recovery_dois": 0,
-    "late_recovery_pending_doi": 0
+    "duplicates": 0,
+    "records_enriched": 0
   },
   "new_dois": [],
   "seed_dois": [],
@@ -28,34 +26,26 @@
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-16 TO 2026-12-16]",
-      "status": "success",
-      "http_status": 200,
-      "attempts": 1,
-      "duration_seconds": 17.4,
-      "pages": 1,
-      "items_returned": 156,
-      "error": null,
-      "new_dois": 0,
-      "seed_dois": 0,
-      "duplicates": 156,
-      "records_enriched": 2
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-17 TO 2026-12-17]",
+      "status": "failed",
+      "http_status": 500,
+      "attempts": 3,
+      "duration_seconds": 151.48,
+      "pages": 0,
+      "items_returned": 0,
+      "error": "HTTP 500: <!doctype html>\n<html lang=\"en\" class=\"vf-no-js\">\n  <head>\n    <script>\n// Detect if JS is on and swap vf-no-js for vf-js on the html element\n(function(H){H.className=H.className.replace(/\\bvf-no-js\\b"
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-16 TO 2026-12-16]",
-      "status": "success",
-      "http_status": 200,
-      "attempts": 1,
-      "duration_seconds": 29.225,
-      "pages": 1,
-      "items_returned": 36,
-      "error": null,
-      "new_dois": 0,
-      "seed_dois": 0,
-      "duplicates": 36,
-      "records_enriched": 1
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-17 TO 2026-12-17]",
+      "status": "failed",
+      "http_status": 503,
+      "attempts": 3,
+      "duration_seconds": 122.156,
+      "pages": 0,
+      "items_returned": 0,
+      "error": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
     }
   },
-  "completed_at": "2026-12-16T18:18:42+08:00"
+  "completed_at": "2026-12-17T11:36:42+08:00"
 }
