@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T02:02:53+08:00",
+  "generated_at": "2026-12-18T09:33:08+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 762,
-      "successful_checks": 761,
+      "checks": 763,
+      "successful_checks": 762,
       "failed_checks": 1,
       "checks_with_new_items": 45,
       "total_new_items_observed": 145,
@@ -30,15 +30,15 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-18T02:02:52+08:00",
-      "last_success_at": "2026-12-18T02:02:52+08:00"
+      "last_checked_at": "2026-12-18T09:32:59+08:00",
+      "last_success_at": "2026-12-18T09:32:59+08:00"
     },
     "nature": {
-      "checks": 762,
-      "successful_checks": 762,
+      "checks": 763,
+      "successful_checks": 763,
       "failed_checks": 0,
-      "checks_with_new_items": 304,
-      "total_new_items_observed": 1738,
+      "checks_with_new_items": 305,
+      "total_new_items_observed": 1743,
       "new_item_checks_by_hour": {
         "21:00-21:59": 32,
         "08:00-08:59": 27,
@@ -48,7 +48,7 @@
         "23:00-23:59": 18,
         "19:00-19:59": 14,
         "03:00-03:59": 14,
-        "09:00-09:59": 12,
+        "09:00-09:59": 13,
         "18:00-18:59": 12,
         "17:00-17:59": 11,
         "06:00-06:59": 11,
@@ -69,24 +69,24 @@
         "Wednesday": 65,
         "Tuesday": 59,
         "Thursday": 59,
-        "Friday": 54,
+        "Friday": 55,
         "Saturday": 36,
         "Monday": 27,
         "Sunday": 4
       },
-      "last_checked_at": "2026-12-18T02:02:52+08:00",
-      "last_success_at": "2026-12-18T02:02:52+08:00"
+      "last_checked_at": "2026-12-18T09:32:59+08:00",
+      "last_success_at": "2026-12-18T09:32:59+08:00"
     },
     "science": {
-      "checks": 762,
-      "successful_checks": 762,
+      "checks": 763,
+      "successful_checks": 763,
       "failed_checks": 0,
-      "checks_with_new_items": 21,
-      "total_new_items_observed": 692,
+      "checks_with_new_items": 22,
+      "total_new_items_observed": 734,
       "new_item_checks_by_hour": {
         "08:00-08:59": 7,
+        "09:00-09:59": 3,
         "04:00-04:59": 3,
-        "09:00-09:59": 2,
         "10:00-10:59": 2,
         "05:00-05:59": 2,
         "07:00-07:59": 1,
@@ -96,12 +96,12 @@
         "00:00-00:59": 1
       },
       "new_item_checks_by_weekday": {
-        "Friday": 18,
+        "Friday": 19,
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-18T02:02:52+08:00",
-      "last_success_at": "2026-12-18T02:02:52+08:00"
+      "last_checked_at": "2026-12-18T09:32:59+08:00",
+      "last_success_at": "2026-12-18T09:32:59+08:00"
     }
   }
 }
