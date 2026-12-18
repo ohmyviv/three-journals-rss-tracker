@@ -1,51 +1,63 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-17T113208p0800",
-  "checked_at": "2026-12-17T11:32:08+08:00",
+  "run_id": "europe-pmc-2026-12-18T104345p0800",
+  "checked_at": "2026-12-18T10:43:45+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-17T07:41:00+08:00",
-  "triggered_at": "2026-12-17T11:32:08+08:00",
-  "scheduler_delay_minutes": 231.1,
+  "scheduled_for": "2026-12-18T07:41:00+08:00",
+  "triggered_at": "2026-12-18T10:43:45+08:00",
+  "scheduler_delay_minutes": 182.8,
   "scheduler_delayed": true,
-  "status": "failed",
+  "status": "success",
   "counts": {
-    "items_seen": 0,
-    "new_dois": 0,
+    "items_seen": 191,
+    "new_dois": 1,
     "seed_dois": 0,
     "new_pending_doi": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 0,
-    "records_enriched": 0
+    "duplicates": 190,
+    "records_enriched": 2,
+    "late_recovery_dois": 0,
+    "late_recovery_pending_doi": 0
   },
-  "new_dois": [],
+  "new_dois": [
+    "10.1016/j.cell.2026.11.031"
+  ],
   "seed_dois": [],
   "new_pending_keys": [],
   "seed_pending_keys": [],
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-17 TO 2026-12-17]",
-      "status": "failed",
-      "http_status": 500,
-      "attempts": 3,
-      "duration_seconds": 151.48,
-      "pages": 0,
-      "items_returned": 0,
-      "error": "HTTP 500: <!doctype html>\n<html lang=\"en\" class=\"vf-no-js\">\n  <head>\n    <script>\n// Detect if JS is on and swap vf-no-js for vf-js on the html element\n(function(H){H.className=H.className.replace(/\\bvf-no-js\\b"
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-18 TO 2026-12-18]",
+      "status": "success",
+      "http_status": 200,
+      "attempts": 1,
+      "duration_seconds": 1.043,
+      "pages": 1,
+      "items_returned": 156,
+      "error": null,
+      "new_dois": 0,
+      "seed_dois": 0,
+      "duplicates": 156,
+      "records_enriched": 1
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-17 TO 2026-12-17]",
-      "status": "failed",
-      "http_status": 503,
-      "attempts": 3,
-      "duration_seconds": 122.156,
-      "pages": 0,
-      "items_returned": 0,
-      "error": "HTTP 503: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-18 TO 2026-12-18]",
+      "status": "success",
+      "http_status": 200,
+      "attempts": 1,
+      "duration_seconds": 0.816,
+      "pages": 1,
+      "items_returned": 35,
+      "error": null,
+      "new_dois": 1,
+      "seed_dois": 0,
+      "duplicates": 34,
+      "records_enriched": 1
     }
   },
-  "completed_at": "2026-12-17T11:36:42+08:00"
+  "completed_at": "2026-12-18T10:43:47+08:00"
 }
