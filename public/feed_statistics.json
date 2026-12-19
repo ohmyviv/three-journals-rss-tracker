@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T22:32:57+08:00",
+  "generated_at": "2026-12-20T01:16:32+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 773,
-      "successful_checks": 772,
+      "checks": 774,
+      "successful_checks": 773,
       "failed_checks": 1,
       "checks_with_new_items": 45,
       "total_new_items_observed": 145,
@@ -30,19 +30,19 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-19T22:32:55+08:00",
-      "last_success_at": "2026-12-19T22:32:55+08:00"
+      "last_checked_at": "2026-12-20T01:16:31+08:00",
+      "last_success_at": "2026-12-20T01:16:31+08:00"
     },
     "nature": {
-      "checks": 773,
-      "successful_checks": 773,
+      "checks": 774,
+      "successful_checks": 774,
       "failed_checks": 0,
-      "checks_with_new_items": 308,
-      "total_new_items_observed": 1757,
+      "checks_with_new_items": 309,
+      "total_new_items_observed": 1758,
       "new_item_checks_by_hour": {
         "21:00-21:59": 32,
         "08:00-08:59": 27,
-        "01:00-01:59": 26,
+        "01:00-01:59": 27,
         "00:00-00:59": 22,
         "02:00-02:59": 22,
         "23:00-23:59": 19,
@@ -72,14 +72,14 @@
         "Friday": 56,
         "Saturday": 38,
         "Monday": 27,
-        "Sunday": 4
+        "Sunday": 5
       },
-      "last_checked_at": "2026-12-19T22:32:55+08:00",
-      "last_success_at": "2026-12-19T22:32:55+08:00"
+      "last_checked_at": "2026-12-20T01:16:31+08:00",
+      "last_success_at": "2026-12-20T01:16:31+08:00"
     },
     "science": {
-      "checks": 773,
-      "successful_checks": 773,
+      "checks": 774,
+      "successful_checks": 774,
       "failed_checks": 0,
       "checks_with_new_items": 22,
       "total_new_items_observed": 734,
@@ -100,8 +100,8 @@
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-19T22:32:55+08:00",
-      "last_success_at": "2026-12-19T22:32:55+08:00"
+      "last_checked_at": "2026-12-20T01:16:31+08:00",
+      "last_success_at": "2026-12-20T01:16:31+08:00"
     }
   }
 }
