@@ -3,16 +3,16 @@
     "etag": "\"c8b71001e8d1e0dde91c97f9ec2564a2\"",
     "last_modified": null,
     "feed_hash": "828d7bfd9ff3fff6628762f63516693a0aa243e270dceab344d64429b1cff29a",
-    "last_success_at": "2026-12-19T14:06:33+08:00",
-    "last_checked_at": "2026-12-19T14:06:33+08:00",
+    "last_success_at": "2026-12-19T16:10:17+08:00",
+    "last_checked_at": "2026-12-19T16:10:17+08:00",
     "last_status": "not_modified",
     "last_error": null
   },
   "science": {
-    "last_checked_at": "2026-12-19T14:06:33+08:00",
+    "last_checked_at": "2026-12-19T16:10:17+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_success_at": "2026-12-19T14:06:33+08:00",
+    "last_success_at": "2026-12-19T16:10:17+08:00",
     "primary_last_status": "failed",
     "primary_last_http_status": 403,
     "fallback_last_success_at": "2026-10-02T22:56:16+08:00",
@@ -24,10 +24,10 @@
     "feed_hash": "63ff97e8ebdd7823a33ca6e975efbc138e85b215fd93f9e801d6744e2676bd36"
   },
   "cell": {
-    "last_checked_at": "2026-12-19T14:06:33+08:00",
+    "last_checked_at": "2026-12-19T16:10:17+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_success_at": "2026-12-19T14:06:33+08:00",
+    "last_success_at": "2026-12-19T16:10:17+08:00",
     "primary_last_status": "failed",
     "primary_last_http_status": 403,
     "fallback_last_success_at": "2026-10-02T22:56:16+08:00",
