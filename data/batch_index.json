@@ -2228,5 +2228,21 @@
     "cross_day_carryover_doi_count": 4,
     "cross_day_carryover_missing_doi_count": 0,
     "path": "public/batches/2026-12-18.json"
+  },
+  "daily-2026-12-19": {
+    "batch_id": "daily-2026-12-19",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T14:07:14+08:00",
+    "status": "success_new_items",
+    "flags": [
+      "scheduler_delayed",
+      "cross_day_carryover"
+    ],
+    "new_doi_count": 19,
+    "new_missing_doi_count": 0,
+    "late_recovery_doi_count": 0,
+    "cross_day_carryover_doi_count": 8,
+    "cross_day_carryover_missing_doi_count": 0,
+    "path": "public/batches/2026-12-19.json"
   }
 }
