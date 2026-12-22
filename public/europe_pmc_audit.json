@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-21T103932p0800",
-  "checked_at": "2026-12-21T10:39:32+08:00",
+  "run_id": "europe-pmc-2026-12-22T121229p0800",
+  "checked_at": "2026-12-22T12:12:29+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-21T07:41:00+08:00",
-  "triggered_at": "2026-12-21T10:39:32+08:00",
-  "scheduler_delay_minutes": 178.5,
+  "scheduled_for": "2026-12-22T07:41:00+08:00",
+  "triggered_at": "2026-12-22T12:12:29+08:00",
+  "scheduler_delay_minutes": 271.5,
   "scheduler_delayed": true,
   "status": "success",
   "counts": {
@@ -17,7 +17,7 @@
     "seed_pending_doi": 0,
     "resolved_dois": 0,
     "duplicates": 195,
-    "records_enriched": 5,
+    "records_enriched": 0,
     "late_recovery_dois": 0,
     "late_recovery_pending_doi": 0
   },
@@ -28,34 +28,34 @@
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-22 TO 2026-12-22]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 1.643,
+      "duration_seconds": 1.71,
       "pages": 1,
       "items_returned": 163,
       "error": null,
       "new_dois": 0,
       "seed_dois": 0,
       "duplicates": 163,
-      "records_enriched": 2
+      "records_enriched": 0
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-21 TO 2026-12-21]",
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-22 TO 2026-12-22]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 0.697,
+      "duration_seconds": 1.767,
       "pages": 1,
       "items_returned": 32,
       "error": null,
       "new_dois": 0,
       "seed_dois": 0,
       "duplicates": 32,
-      "records_enriched": 3
+      "records_enriched": 0
     }
   },
-  "completed_at": "2026-12-21T10:39:35+08:00"
+  "completed_at": "2026-12-22T12:12:33+08:00"
 }
