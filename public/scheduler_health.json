@@ -1,22 +1,25 @@
 {
-  "generated_at": "2026-12-23T17:51:15+08:00",
+  "generated_at": "2026-12-23T17:51:59+08:00",
   "status": "scheduler_delayed",
-  "total_events": 1988,
+  "total_events": 1989,
   "latest_event": {
-    "workflow": "rss_discovery",
-    "trigger_type": "schedule",
-    "schedule_expression_utc": "7 3 * * *",
-    "scheduled_for": "2026-12-23T11:07:00+08:00",
-    "triggered_at": "2026-12-23T17:51:14+08:00",
-    "delay_minutes": 404.2,
+    "workflow": "freeze_daily_batch",
+    "trigger_type": "workflow_run",
+    "schedule_expression_utc": null,
+    "scheduled_for": null,
+    "triggered_at": "2026-12-23T17:51:58+08:00",
+    "delay_minutes": null,
     "delay_threshold_minutes": 15,
-    "scheduler_delayed": true,
-    "status": "scheduler_delayed",
-    "late_discovery_recovery": true,
-    "intended_batch_date": "2026-12-23",
-    "run_id": "discover-2026-12-23T175114p0800",
+    "scheduler_delayed": false,
+    "status": "non_scheduled",
+    "batch_id": "daily-2026-12-23",
+    "target_date": "2026-12-23",
     "outcome": "success_new_items",
-    "completed_at": "2026-12-23T17:51:15+08:00"
+    "late_recovery_dois": 1,
+    "cross_day_carryover_dois": 0,
+    "cross_day_carryover_missing_doi": 0,
+    "recovery_updated_batch": true,
+    "completed_at": "2026-12-23T17:51:59+08:00"
   },
   "workflows": {
     "rss_discovery": {
@@ -42,7 +45,7 @@
       }
     },
     "freeze_daily_batch": {
-      "runs": 1057,
+      "runs": 1058,
       "scheduled_runs": 264,
       "delayed_runs": 264,
       "max_delay_minutes": 1420.2,
@@ -51,15 +54,19 @@
         "trigger_type": "workflow_run",
         "schedule_expression_utc": null,
         "scheduled_for": null,
-        "triggered_at": "2026-12-23T16:55:49+08:00",
+        "triggered_at": "2026-12-23T17:51:58+08:00",
         "delay_minutes": null,
         "delay_threshold_minutes": 15,
         "scheduler_delayed": false,
         "status": "non_scheduled",
         "batch_id": "daily-2026-12-23",
         "target_date": "2026-12-23",
-        "outcome": "checked_existing_no_new_recovery",
-        "completed_at": "2026-12-23T16:55:49+08:00"
+        "outcome": "success_new_items",
+        "late_recovery_dois": 1,
+        "cross_day_carryover_dois": 0,
+        "cross_day_carryover_missing_doi": 0,
+        "recovery_updated_batch": true,
+        "completed_at": "2026-12-23T17:51:59+08:00"
       }
     },
     "europe_pmc_audit": {
