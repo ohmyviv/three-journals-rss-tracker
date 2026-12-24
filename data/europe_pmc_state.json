@@ -1,18 +1,18 @@
 {
   "science": {
-    "last_checked_at": "2026-12-23T11:39:10+08:00",
-    "last_success_at": "2026-12-23T11:39:10+08:00",
+    "last_checked_at": "2026-12-24T11:41:59+08:00",
+    "last_success_at": "2026-12-24T11:41:59+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-23 TO 2026-12-23]",
+    "last_query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-24 TO 2026-12-24]",
     "last_mode": "live"
   },
   "cell": {
-    "last_checked_at": "2026-12-23T11:39:10+08:00",
-    "last_success_at": "2026-12-23T11:39:10+08:00",
+    "last_checked_at": "2026-12-24T11:41:59+08:00",
+    "last_success_at": "2026-12-24T11:41:59+08:00",
     "last_status": "success",
     "last_error": null,
-    "last_query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-23 TO 2026-12-23]",
+    "last_query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-24 TO 2026-12-24]",
     "last_mode": "live"
   }
 }
