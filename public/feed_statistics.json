@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T03:14:11+08:00",
+  "generated_at": "2026-12-25T10:38:59+08:00",
   "timezone": "Asia/Shanghai",
   "feeds": {
     "cell": {
-      "checks": 804,
-      "successful_checks": 803,
+      "checks": 805,
+      "successful_checks": 804,
       "failed_checks": 1,
       "checks_with_new_items": 46,
       "total_new_items_observed": 151,
@@ -30,12 +30,12 @@
         "Saturday": 5,
         "Monday": 1
       },
-      "last_checked_at": "2026-12-25T03:14:11+08:00",
-      "last_success_at": "2026-12-25T03:14:11+08:00"
+      "last_checked_at": "2026-12-25T10:38:56+08:00",
+      "last_success_at": "2026-12-25T10:38:56+08:00"
     },
     "nature": {
-      "checks": 804,
-      "successful_checks": 804,
+      "checks": 805,
+      "successful_checks": 805,
       "failed_checks": 0,
       "checks_with_new_items": 316,
       "total_new_items_observed": 1804,
@@ -74,20 +74,20 @@
         "Monday": 28,
         "Sunday": 5
       },
-      "last_checked_at": "2026-12-25T03:14:11+08:00",
-      "last_success_at": "2026-12-25T03:14:11+08:00"
+      "last_checked_at": "2026-12-25T10:38:56+08:00",
+      "last_success_at": "2026-12-25T10:38:56+08:00"
     },
     "science": {
-      "checks": 804,
-      "successful_checks": 804,
+      "checks": 805,
+      "successful_checks": 805,
       "failed_checks": 0,
-      "checks_with_new_items": 22,
-      "total_new_items_observed": 734,
+      "checks_with_new_items": 23,
+      "total_new_items_observed": 771,
       "new_item_checks_by_hour": {
         "08:00-08:59": 7,
         "09:00-09:59": 3,
+        "10:00-10:59": 3,
         "04:00-04:59": 3,
-        "10:00-10:59": 2,
         "05:00-05:59": 2,
         "07:00-07:59": 1,
         "16:00-16:59": 1,
@@ -96,12 +96,12 @@
         "00:00-00:59": 1
       },
       "new_item_checks_by_weekday": {
-        "Friday": 19,
+        "Friday": 20,
         "Saturday": 2,
         "Wednesday": 1
       },
-      "last_checked_at": "2026-12-25T03:14:11+08:00",
-      "last_success_at": "2026-12-25T03:14:11+08:00"
+      "last_checked_at": "2026-12-25T10:38:56+08:00",
+      "last_success_at": "2026-12-25T10:38:56+08:00"
     }
   }
 }
