@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "run_id": "discover-2026-12-27T150436p0800",
+  "run_id": "discover-2026-12-27T170130p0800",
   "mode": "live",
-  "checked_at": "2026-12-27T15:04:36+08:00",
+  "checked_at": "2026-12-27T17:01:30+08:00",
   "timezone": "Asia/Shanghai",
   "status": "partial_success",
   "trigger_type": "schedule",
-  "schedule_expression_utc": "7 1 * * *",
-  "scheduled_for": "2026-12-27T09:07:00+08:00",
-  "triggered_at": "2026-12-27T15:04:36+08:00",
-  "scheduler_delay_minutes": 357.6,
+  "schedule_expression_utc": "23 2 * * *",
+  "scheduled_for": "2026-12-27T10:23:00+08:00",
+  "triggered_at": "2026-12-27T17:01:30+08:00",
+  "scheduler_delay_minutes": 398.5,
   "scheduler_delayed": true,
   "late_discovery_recovery": true,
   "intended_batch_date": "2026-12-27",
@@ -37,5 +37,5 @@
   "new_pending_keys": [],
   "seed_dois": [],
   "seed_pending_keys": [],
-  "completed_at": "2026-12-27T15:06:37+08:00"
+  "completed_at": "2026-12-27T17:03:31+08:00"
 }
