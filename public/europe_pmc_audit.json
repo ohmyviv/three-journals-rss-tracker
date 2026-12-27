@@ -1,63 +1,61 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-26T112141p0800",
-  "checked_at": "2026-12-26T11:21:41+08:00",
+  "run_id": "europe-pmc-2026-12-27T105119p0800",
+  "checked_at": "2026-12-27T10:51:19+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-26T07:41:00+08:00",
-  "triggered_at": "2026-12-26T11:21:41+08:00",
-  "scheduler_delay_minutes": 220.7,
+  "scheduled_for": "2026-12-27T07:41:00+08:00",
+  "triggered_at": "2026-12-27T10:51:19+08:00",
+  "scheduler_delay_minutes": 190.3,
   "scheduler_delayed": true,
   "status": "success",
   "counts": {
-    "items_seen": 238,
-    "new_dois": 1,
+    "items_seen": 204,
+    "new_dois": 0,
     "seed_dois": 0,
     "new_pending_doi": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 237,
-    "records_enriched": 46,
+    "duplicates": 204,
+    "records_enriched": 0,
     "late_recovery_dois": 0,
     "late_recovery_pending_doi": 0
   },
-  "new_dois": [
-    "10.1016/j.cell.2026.11.037"
-  ],
+  "new_dois": [],
   "seed_dois": [],
   "new_pending_keys": [],
   "seed_pending_keys": [],
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-26 TO 2026-12-26]",
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-27 TO 2026-12-27]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 1.717,
+      "duration_seconds": 1.683,
       "pages": 1,
-      "items_returned": 201,
+      "items_returned": 167,
       "error": null,
       "new_dois": 0,
       "seed_dois": 0,
-      "duplicates": 201,
-      "records_enriched": 38
+      "duplicates": 167,
+      "records_enriched": 0
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-26 TO 2026-12-26]",
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-27 TO 2026-12-27]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 0.802,
+      "duration_seconds": 2.785,
       "pages": 1,
       "items_returned": 37,
       "error": null,
-      "new_dois": 1,
+      "new_dois": 0,
       "seed_dois": 0,
-      "duplicates": 36,
-      "records_enriched": 8
+      "duplicates": 37,
+      "records_enriched": 0
     }
   },
-  "completed_at": "2026-12-26T11:21:44+08:00"
+  "completed_at": "2026-12-27T10:51:24+08:00"
 }
