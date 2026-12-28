@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-27T105119p0800",
-  "checked_at": "2026-12-27T10:51:19+08:00",
+  "run_id": "europe-pmc-2026-12-28T111748p0800",
+  "checked_at": "2026-12-28T11:17:48+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-27T07:41:00+08:00",
-  "triggered_at": "2026-12-27T10:51:19+08:00",
-  "scheduler_delay_minutes": 190.3,
+  "scheduled_for": "2026-12-28T07:41:00+08:00",
+  "triggered_at": "2026-12-28T11:17:48+08:00",
+  "scheduler_delay_minutes": 216.8,
   "scheduler_delayed": true,
   "status": "success",
   "counts": {
@@ -28,11 +28,11 @@
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-27 TO 2026-12-27]",
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-28 TO 2026-12-28]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 1.683,
+      "duration_seconds": 3.031,
       "pages": 1,
       "items_returned": 167,
       "error": null,
@@ -43,11 +43,11 @@
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-27 TO 2026-12-27]",
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-28 TO 2026-12-28]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 2.785,
+      "duration_seconds": 1.124,
       "pages": 1,
       "items_returned": 37,
       "error": null,
@@ -57,5 +57,5 @@
       "records_enriched": 0
     }
   },
-  "completed_at": "2026-12-27T10:51:24+08:00"
+  "completed_at": "2026-12-28T11:17:52+08:00"
 }
