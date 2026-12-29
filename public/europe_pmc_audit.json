@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
-  "run_id": "europe-pmc-2026-12-28T111748p0800",
-  "checked_at": "2026-12-28T11:17:48+08:00",
+  "run_id": "europe-pmc-2026-12-29T125655p0800",
+  "checked_at": "2026-12-29T12:56:55+08:00",
   "trigger_type": "schedule",
   "schedule_expression_utc": "41 23 * * *",
-  "scheduled_for": "2026-12-28T07:41:00+08:00",
-  "triggered_at": "2026-12-28T11:17:48+08:00",
-  "scheduler_delay_minutes": 216.8,
+  "scheduled_for": "2026-12-29T07:41:00+08:00",
+  "triggered_at": "2026-12-29T12:56:55+08:00",
+  "scheduler_delay_minutes": 315.9,
   "scheduler_delayed": true,
   "status": "success",
   "counts": {
-    "items_seen": 204,
+    "items_seen": 201,
     "new_dois": 0,
     "seed_dois": 0,
     "new_pending_doi": 0,
     "seed_pending_doi": 0,
     "resolved_dois": 0,
-    "duplicates": 204,
-    "records_enriched": 0,
+    "duplicates": 201,
+    "records_enriched": 7,
     "late_recovery_dois": 0,
     "late_recovery_pending_doi": 0
   },
@@ -28,26 +28,26 @@
   "journals": {
     "science": {
       "mode": "live",
-      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-28 TO 2026-12-28]",
+      "query": "JOURNAL:\"Science\" AND FIRST_PDATE:[2026-11-29 TO 2026-12-29]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 3.031,
+      "duration_seconds": 1.789,
       "pages": 1,
-      "items_returned": 167,
+      "items_returned": 164,
       "error": null,
       "new_dois": 0,
       "seed_dois": 0,
-      "duplicates": 167,
-      "records_enriched": 0
+      "duplicates": 164,
+      "records_enriched": 7
     },
     "cell": {
       "mode": "live",
-      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-28 TO 2026-12-28]",
+      "query": "JOURNAL:\"Cell\" AND FIRST_PDATE:[2026-11-29 TO 2026-12-29]",
       "status": "success",
       "http_status": 200,
       "attempts": 1,
-      "duration_seconds": 1.124,
+      "duration_seconds": 0.725,
       "pages": 1,
       "items_returned": 37,
       "error": null,
@@ -57,5 +57,5 @@
       "records_enriched": 0
     }
   },
-  "completed_at": "2026-12-28T11:17:52+08:00"
+  "completed_at": "2026-12-29T12:56:58+08:00"
 }
