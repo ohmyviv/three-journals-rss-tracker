@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "batch_id": "daily-2026-12-29",
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:17:54+08:00",
-  "cutoff_at": "2026-12-29T12:17:00+08:00",
+  "batch_id": "daily-2026-12-30",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:51:13+08:00",
+  "cutoff_at": "2026-12-30T12:17:00+08:00",
   "timezone": "Asia/Shanghai",
-  "status": "partial_sources",
+  "status": "success_new_items",
   "flags": [
     "scheduler_delayed"
   ],
@@ -13,21 +13,21 @@
   "scheduler_delayed": true,
   "freeze_trigger_type": "workflow_run",
   "freeze_scheduled_for": null,
-  "freeze_triggered_at": "2026-12-29T12:17:54+08:00",
+  "freeze_triggered_at": "2026-12-30T15:51:13+08:00",
   "freeze_delay_minutes": null,
   "replaced_premature_batch": false,
   "recovery_updated_batch": false,
-  "latest_discovery_run_id": "discover-2026-12-29T121517p0800",
-  "latest_discovery_checked_at": "2026-12-29T12:15:17+08:00",
-  "latest_discovery_scheduled_for": "2026-12-29T06:23:00+08:00",
-  "latest_discovery_delay_minutes": 352.3,
+  "latest_discovery_run_id": "discover-2026-12-30T155033p0800",
+  "latest_discovery_checked_at": "2026-12-30T15:50:33+08:00",
+  "latest_discovery_scheduled_for": "2026-12-30T09:07:00+08:00",
+  "latest_discovery_delay_minutes": 403.6,
   "source_status": {
-    "nature": "failed",
+    "nature": "not_modified",
     "science": "success",
     "cell": "success"
   },
   "counts": {
-    "new_dois": 0,
+    "new_dois": 1,
     "new_missing_doi": 0,
     "late_recovery_dois": 0,
     "late_recovery_missing_doi": 0,
@@ -42,7 +42,49 @@
     "zero_new_day_action": "Use capacity to process the oldest/highest-priority backlog items",
     "overflow_action": "Keep every new item in the full list; defer lower-priority deep analyses across later days"
   },
-  "new_items": [],
+  "new_items": [
+    {
+      "doi": "10.1016/j.cell.2026.12.001",
+      "journal": "Cell",
+      "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance.",
+      "source_url": "https://doi.org/10.1016/j.cell.2026.12.001",
+      "rss_reported_time": "2026-12-28T08:00:00+08:00",
+      "first_seen_at": "2026-12-30T11:43:53+08:00",
+      "appearance_window_start": "2026-12-29T12:56:55+08:00",
+      "appearance_window_end": "2026-12-30T11:43:53+08:00",
+      "authors_rss": [
+        "Fang H",
+        "Jiang L",
+        "da Veiga Leprevost F",
+        "Jian R",
+        "Glinos D",
+        "Lappalainen T",
+        "Nesvizhskii AI",
+        "Reiner AP",
+        "Snyder MP",
+        "Tang H"
+      ],
+      "tags_rss": [
+        "Journal Article"
+      ],
+      "summary_rss": "Protein abundance is a key determinant of cellular phenotype, yet how genetic variation, sex, and age relate to protein variation across normal human organs remains incompletely mapped. Here, we quantify >10,000 proteins in 720 specimens across five Genotype-Tissue Expression (GTEx) tissues, characterizing inter-individual variation beyond tissue-averaged proteomes. Sex-associated differences, particularly among autosomal proteins, were highly tissue dependent, whereas age associations showed greater cross-tissue sharing. We identify nearly 2,000 cis-protein quantitative trait loci (cis-pQTLs) with broad cross-tissue sharing. Integration with matched transcriptomes reveals weak correspondence between inter-individual RNA and protein variation within tissues, indicating that RNA abundance alone is often an incomplete proxy for protein variation. Comparison with plasma pQTL studies reveals a \"tissue-plasma gap\": plasma trans-pQTLs transfer substantially less well than cis-pQTLs. This multi-tissue map provides a resource for interpreting complex-trait genome-wide association study (GWAS) loci, investigating the biology underlying proteogenomic associations and delineating the empirical limits of using plasma pQTLs as proxies for tissue effects.",
+      "enrichment_status": "europe_pmc_enriched",
+      "discovery_source": "cell_europe_pmc",
+      "china_team_status": "no_china_signal",
+      "china_institutions": [],
+      "china_key_authors": [],
+      "china_team_evidence": [
+        "europe_pmc:affiliation_checked"
+      ],
+      "queue_status": "not_queued",
+      "included_as_late_recovery": false,
+      "cross_day_carryover": false,
+      "carryover_from_date": null,
+      "intended_batch_date": null,
+      "scheduled_for": null,
+      "scheduler_delay_minutes": null
+    }
+  ],
   "missing_doi_items": [],
   "deep_analysis_backlog": [
     {
@@ -66,7 +108,7 @@
       "first_formal_batch_date": "2026-10-16",
       "source_url": "https://www.science.org/doi/abs/10.1126/science.aen2359?af=R",
       "evidence_level": "abstract_available",
-      "last_enrichment_success_at": "2026-12-28T14:19:48+08:00"
+      "last_enrichment_success_at": "2026-12-30T14:15:56+08:00"
     }
   ]
 }
